@@ -1,0 +1,90 @@
+body {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    height: 100vh;
+}
+
+#calculator {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    flex-shrink: 0;
+    height: 550px;
+    width: 450px;
+    background-color: black;
+    border: solid;
+    border-radius: 10px;
+}
+
+#display {
+    height: 120px;
+    width: 100%;
+    border: none;
+    text-align: right;
+    font-size: 70px;
+    background-color: black;
+    color: white;
+    border-radius: 10px;
+}
+
+#buttonGrid {
+    flex: 1;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(5, 1fr);
+    width: 100%;
+}
+
+button {
+    font-size: 40px;
+    color: white;
+    background-color: rgb(53, 52, 52);
+    border: none;
+    border-radius: 100px;
+    margin: 5px;
+    cursor: pointer;
+    transition: background-color 15ms;
+}
+
+button:hover {
+    background-color: rgb(65, 63, 63);
+}
+
+button:active {
+    background-color: rgb(84, 81, 81);
+}
+
+#buttonGrid > button:nth-child(17) {
+    grid-column: span 2;
+    border-radius: 50px;
+}
+
+.opBtn {
+    background-color: orange;
+    transition: background-color 15ms;
+}
+
+.opBtn:hover {
+    background-color: rgb(234, 152, 0);
+}
+
+.opBtn:active {
+    background-color: rgb(211, 137, 0);
+}
+
+.specialBtn {
+    background-color: rgb(86, 86, 86);
+    transition: background-color 15ms;
+}
+
+.specialBtn:hover {
+    background-color: rgb(97, 97, 97);
+}
+
+.specialBtn:active {
+    background-color: rgb(117, 116, 116);
+}
